@@ -1,0 +1,17 @@
+[project]
+name = "mockup-video-from-images"
+version = "0.1.0"
+description = "CLI application to create mockup videos from images with motion effects and transitions"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "moviepy",
+    "pillow",
+    "toml",
+]
+
+[project.scripts]
+mockup-video = "mockup_video.__main__:main"
+
+[tool.uv]
+package = true
